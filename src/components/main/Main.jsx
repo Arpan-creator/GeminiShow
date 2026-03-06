@@ -104,6 +104,11 @@ const Main = () => {
 							value={input}
 							type="text"
 							placeholder="Enter the Prompt Here"
+							//  style={{backgroundColor:"red"}}
+							onKeyDown={(e)=>{
+								if(e.key=="Enter"){
+								onSent()}
+							}}
 						/>
 						<div>
 							<img src={assets.gallery_icon} alt="" />
